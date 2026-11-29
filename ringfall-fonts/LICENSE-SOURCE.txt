@@ -1,0 +1,5 @@
+Original work: ringfall by @rehan (Patch)
+https://patch.gg/games/rehan/ringfall
+Source: https://git.patch.gg/rehan/ringfall.git commit 64e8ace
+Fonts: Funnel Sans / Funnel Display (Dicotype, https://github.com/Dicotype/Funnel) and Red Hat Mono (https://github.com/RedHatOfficial/RedHatFont), SIL OFL 1.1 (texts bundled in fonts/LICENSES.txt).
+Collected 2026-11-30.

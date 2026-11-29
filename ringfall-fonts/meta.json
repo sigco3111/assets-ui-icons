@@ -1,0 +1,15 @@
+{
+ "name": "ringfall 웹폰트 (Funnel Sans·Funnel Display·Red Hat Mono, OFL)",
+ "slug": "ringfall-fonts",
+ "zip": "ringfall-fonts.zip",
+ "file": "ringfall-fonts/ringfall-fonts.zip",
+ "author": "The Funnel Project Authors (Dicotype) / The Red Hat Project Authors",
+ "url": "https://patch.gg/games/rehan/ringfall",
+ "license": "OFL-1.1",
+ "attr": "required (OFL-1.1): OFL 전문 유지, 폰트 단독 판매 금지, 수정본 동일 라이선스",
+ "date": "2026-11-30",
+ "tags": "font,woff2,webfont,sans,display,monospace,funnel-sans,funnel-display,red-hat-mono,latin,ofl",
+ "kind": "폰트",
+ "notes": "Funnel Sans Light·Funnel Display Light·Red Hat Mono Regular woff2 3종+OFL 전문(LICENSES.txt). 각 217~231 코드포인트 라틴 전용(한글 없음), 게임 빌드용 서브셋일 수 있음(원본 미대조). ringfall의 public/fonts에서 수집. Patch Pixel 폰트는 Patch 자체 서체라 제외",
+ "preview": "preview.png"
+}
