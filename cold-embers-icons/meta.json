@@ -1,0 +1,15 @@
+{
+ "name": "Cold Embers SVG 아이콘 (307개, GPL)",
+ "slug": "cold-embers-icons",
+ "zip": "cold-embers-icons.zip",
+ "file": "cold-embers-icons/cold-embers-icons.zip",
+ "author": "worldv4nquisher-cyber (Cold Embers 寒烬北行)",
+ "url": "https://github.com/worldv4nquisher-cyber/Cold-Embers",
+ "license": "GPL 3.0 (GPL-3.0-or-later)",
+ "attr": "필수(GPL-3.0-or-later): 원작자 worldv4nquisher-cyber 표기, GPL 전문과 저작권 고지 유지, 이를 포함한 결과물은 GPL 조건 적용(게임 통합 시 범위 별도 검토)",
+ "date": "2026-11-30",
+ "tags": "icons,svg,gpl,cold-embers,buildings,survival,colorful",
+ "notes": "게임 Cold Embers의 아이콘 원본 SVG 307개(64x64 컬러 일러스트풍: 건물 b1·b2, 재료 m, 소아이콘 g1·g2, 연구 r, 명령·법령·전문가·퀘스트·UI c, 안내자 x); 저장소 전체가 GPL-3.0-or-later이고 별도 아트 라이선스 없음, 개별 파일 고지 없음; CC0처럼 자유 사용 불가, 포함한 프로젝트에 GPL 의무가 생길 수 있어 사용 전 확인; 소리는 코드 합성이라 미수집; 미리보기는 대표 12개 렌더(직접 제작)",
+ "preview": "preview.png",
+ "kind": "아이콘"
+}

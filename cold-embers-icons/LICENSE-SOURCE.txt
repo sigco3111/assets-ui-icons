@@ -1,0 +1,3 @@
+Source: https://github.com/sigco3111/cold-embers-ko (LICENSE, README.md: GPL-3.0-or-later, same as upstream)
+License: GPL-3.0-or-later; no separate art license in the repo
+Checked: 2026-11-30
