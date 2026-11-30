@@ -1,0 +1,15 @@
+{
+ "name": "Dead Summer 웹폰트 (Black Han Sans·Noto Sans KR 한글 서브셋, Bebas Neue·Oswald, OFL)",
+ "author": "Black Han Sans Project Authors / Google·Adobe (Noto Sans KR) / Dharma Type (Bebas Neue) / Oswald Project Authors",
+ "url": "https://github.com/sigco3111/dead-summer",
+ "license": "OFL-1.1",
+ "attr": "required (OFL-1.1): OFL 전문 유지(fonts/LICENSES.txt), 폰트 단독 판매 금지, 수정본 동일 라이선스",
+ "tags": "font,woff2,webfont,korean,hangul,black-han-sans,noto-sans-kr,bebas-neue,oswald,ofl",
+ "kind": "폰트",
+ "notes": "woff2 5종: Black Han Sans 한글 서브셋, Noto Sans KR 한글 서브셋(Dead Summer 한글화에서 게임 문자열용으로 만든 서브셋이라 전체 한글 글리프가 아님), Bebas Neue Latin 400, Oswald Latin 500·700(fontsource 라틴 서브셋). OFL 전문 4종을 LICENSES.txt에 동봉. 풀 패밀리는 Google Fonts에서 받을 것. 서브셋 글리프 범위는 직접 대조하지 않음",
+ "slug": "dead-summer-fonts",
+ "zip": "dead-summer-fonts.zip",
+ "file": "dead-summer-fonts/dead-summer-fonts.zip",
+ "date": "2026-11-30",
+ "preview": "preview.png"
+}

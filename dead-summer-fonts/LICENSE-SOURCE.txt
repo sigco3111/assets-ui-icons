@@ -1,0 +1,6 @@
+Dead Summer 웹폰트 (SIL OFL 1.1)
+Collected from https://github.com/sigco3111/dead-summer (vendor/fonts), fork of https://github.com/Tetriss22/dead-summer
+Black Han Sans (Black Han Sans Project Authors, https://github.com/zesstype/Black-Han-Sans) - Korean subset woff2 added by the Korean localization
+Noto Sans KR (Google / Adobe, Noto CJK) - Korean subset woff2 added by the Korean localization
+Bebas Neue (Dharma Type) and Oswald (Oswald Project Authors) - Latin woff2 via @fontsource, bundled by the original author
+OFL full texts are in fonts/LICENSES.txt. Keep them with the fonts; do not sell the fonts alone; modified versions stay under OFL.
