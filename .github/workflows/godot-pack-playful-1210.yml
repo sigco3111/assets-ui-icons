@@ -1,0 +1,68 @@
+name: godot-pack-playful-1210
+on:
+  push:
+    paths:
+      - "triggers/godot-pack-playful-1210.txt"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: godot-pack-playful-1210
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: install pillow
+        run: pip install -q pillow
+      - name: build pack
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import os, io, json, zipfile, subprocess, urllib.request, datetime
+          from PIL import Image
+          UA = {'User-Agent': 'Mozilla/5.0'}
+          def get(url):
+              req = urllib.request.Request(url, headers=UA)
+              with urllib.request.urlopen(req, timeout=300) as r:
+                  return r.read()
+          cfg = json.loads(r'''{"folder":"godot-playful-inputs-ui-kit","name":"Playful Inputs UI Kit","download":"https://store.godotengine.org/asset/head-quarters/playful-inputs-ui-kit/download/9408/","preview":"https://asset-store-prod.fra1.digitaloceanspaces.com/assets/3665/Presentation-Godot-3.png","url":"https://store.godotengine.org/asset/head-quarters/playful-inputs-ui-kit/","license":"CC0","license_text":"CC0 1.0 (as stated on the Godot Asset Store page; author states human-made, no AI)","author":"Head Quarters (AmauryH)","tags":"ui,input prompts,godot,controller icons,keyboard,cc0","attr":"optional: Head Quarters (Godot Asset Store)","notes":"Godot Asset Store free asset. Input prompt UI kit (Xbox, PlayStation, Switch, Steam Deck, keyboard/mouse). Source page states CC0."}''')
+          today = datetime.date.today().isoformat()
+          folder = cfg['folder']
+          if os.path.isdir(folder):
+              print('exists, stop'); raise SystemExit(0)
+          data = get(cfg['download'])
+          assert data[:2] == b'PK', 'not a zip'
+          size = len(data)
+          print('zip size', size)
+          os.makedirs(folder, exist_ok=True)
+          im = Image.open(io.BytesIO(get(cfg['preview']))).convert('RGBA')
+          im.thumbnail((768, 768))
+          im.save(folder + '/preview.png', optimize=True)
+          zname = folder + '.zip'
+          if size > 5 * 1024 * 1024:
+              tag = folder + '-v1'
+              open('/tmp/' + zname, 'wb').write(data)
+              subprocess.run(['gh', 'release', 'create', tag, '/tmp/' + zname, '--title', cfg['name'], '--notes', 'Mirror of ' + cfg['url'] + ' (' + cfg['license'] + ', ' + cfg['author'] + ')'], check=True)
+              fileval = 'release:' + tag + '/' + zname
+          else:
+              open(folder + '/' + zname, 'wb').write(data)
+              fileval = folder + '/' + zname
+          meta = {
+              'name': cfg['name'], 'file': fileval, 'zip': zname, 'preview': 'preview.png',
+              'url': cfg['url'], 'license': cfg['license'], 'author': cfg['author'],
+              'tags': cfg['tags'], 'attr': cfg['attr'], 'date': today, 'notes': cfg['notes'], 'kind': 'pack'
+          }
+          json.dump(meta, open(folder + '/meta.json', 'w'), ensure_ascii=False, indent=2)
+          open(folder + '/LICENSE-SOURCE.txt', 'w').write('Source: ' + cfg['url'] + '\nAuthor: ' + cfg['author'] + '\nLicense: ' + cfg['license_text'] + '\nRetrieved: ' + today + '\n')
+          PY
+          F=$(ls -d godot-* 2>/dev/null | head -5 | tr '\n' ' ')
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A godot-* 
+          git commit -m "Add Playful Inputs UI Kit (Godot Asset Store)" || echo nothing
+          git pull --rebase origin main
+          git push origin HEAD:main
