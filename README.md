@@ -1,4 +1,4 @@
-> A8~A13 신규 팩 20개 추가 (현재 총 255팩). 전체 목록·라이선스·귀속: [game-asset-catalog](https://github.com/sigco3111/game-asset-catalog/blob/main/catalog.csv)
+> Godot Asset Store 2팩 추가(2026-12-10, 현재 총 266팩) — Casual UI Pack(CC0), Pixel RPG 아이콘 64종(MIT). A8~A13 신규 팩 20개 추가. 전체 목록·라이선스·귀속: [game-asset-catalog](https://github.com/sigco3111/game-asset-catalog/blob/main/catalog.csv)
 
 # assets-ui-icons
 

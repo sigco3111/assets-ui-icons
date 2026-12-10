@@ -1,0 +1,4 @@
+라이선스 근거 기록 (pixel-rpg-starter-pack)
+- Godot Asset Store 페이지 라이선스 표기: MIT
+- 페이지: https://store.godotengine.org/asset/morbidember/pixel-rpg-starter-pack/
+- 확인일: 2026-12-10
