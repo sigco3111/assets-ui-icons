@@ -1,0 +1,13 @@
+{
+  "name": "구름 어딘가 웹폰트 2종 (Clouds Korean·Fraunces)",
+  "url": "https://github.com/sigco3111/somewhere-in-the-clouds-ko/blob/main/licenses/ATTRIBUTION.md",
+  "author": "Adobe (Noto Serif KR) / The Fraunces Project Authors",
+  "zip": "clouds-webfonts.zip",
+  "file": "clouds-webfonts/clouds-webfonts.zip",
+  "preview": "preview.png",
+  "tags": "font,serif,webfont,korean,hangul,latin,woff,woff2,ofl,글꼴",
+  "license": "OFL 1.1",
+  "attr": "각 폰트 저작권 및 OFL 1.1 고지 보존. 글꼴 단독 판매 금지. 수정본은 동일 라이선스.",
+  "date": "2026-12-17",
+  "notes": "Clouds Korean은 게임 UI에 쓰인 한글만 포함한 Noto Serif KR 680 서브셋. Fraunces는 원본 Latin 가변 WOFF2 (Fontsource 5.3.1)."
+}
